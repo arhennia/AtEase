@@ -13,7 +13,6 @@ export function BookingSuccess() {
   const state = location.state || {};
   const backToSite = partnerSlug ? `/p/${partnerSlug}` : '/';
   const saved = Boolean(state.saved);
-
   const bookingId = state.bookingId || '';
   const providerName = state.providerName || 'Studio';
   const serviceName = state.serviceName || '';
