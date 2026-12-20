@@ -17,8 +17,7 @@ import {
   Clock,
   ShieldCheck,
   Phone
-} from 'lucide-react';
-
+} from 'lucide-react'; 
 export function ClientHome() {
   const navigate = useNavigate();
   
@@ -32,7 +31,6 @@ export function ClientHome() {
   const openBookingModal = useAppStore((state) => state.openBookingModal);
   const openAuthModal = useAppStore((state) => state.openAuthModal);
 
-  // Filter provider list by search query, category, and 3-state service type filter
   const filteredProviders = MOCK_PROVIDERS.filter((provider) => {
     // 1. Search filter
     const matchesSearch =
